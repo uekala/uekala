@@ -25,7 +25,11 @@ I focus on **privacy-friendly, self-hosted solutions** — especially around Hom
 | **[Kassensturz](https://github.com/uekala/kassensturz)** | Local household budget app for Home Assistant (Open Banking / FinTS) | ![Stars](https://img.shields.io/github/stars/uekala/kassensturz?style=flat-square) ![License](https://img.shields.io/github/license/uekala/kassensturz?style=flat-square) |
 | **[Automationscheck](https://github.com/uekala/automationscheck)** | Finds loops and conflicting automations in Home Assistant | ![Stars](https://img.shields.io/github/stars/uekala/automationscheck?style=flat-square) ![License](https://img.shields.io/github/license/uekala/automationscheck?style=flat-square) |
 | **[HA Grok Update Check](https://github.com/uekala/ha-grok-update-check)** | Blueprint: Grok checks for problems before you install a Home Assistant update | ![Stars](https://img.shields.io/github/stars/uekala/ha-grok-update-check?style=flat-square) ![License](https://img.shields.io/github/license/uekala/ha-grok-update-check?style=flat-square) |
-| **[Exitcheck](https://github.com/uekala/exitcheck)** | Evaluate VMware exit (RVTools) against Proxmox VE and Hyper-V in the browser | ![Stars](https://img.shields.io/github/stars/uekala/exitcheck?style=flat-square) ![License](https://img.shields.io/github/license/uekala/exitcheck?style=flat-square) |
+| **[Exitcheck](https://github.com/seidenbit/exitcheck)** | Evaluate VMware exit (RVTools) against Proxmox VE and Hyper-V in the browser | ![Stars](https://img.shields.io/github/stars/seidenbit/exitcheck?style=flat-square) ![License](https://img.shields.io/github/license/seidenbit/exitcheck?style=flat-square) |
+
+### Seidenbit
+
+Software for businesses lives in the **[Seidenbit](https://github.com/seidenbit)** organization. Website: **[seidenbit.de](https://seidenbit.de)**
 
 ### Focus areas
 
